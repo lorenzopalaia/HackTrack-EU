@@ -16,15 +16,16 @@ Whether you're a seasoned hacker or a beginner looking for your first hackathon,
 
 ### 🟢 Upcoming Hackathons
 
-_Last updated: 5 December 2026 at 18:33_
+_Last updated: 8 December 2026 at 23:50_
 
 <!-- UPCOMING_TABLE_START -->
 
-| Hackathon Name                                                                                             | Location            | Date            | Topics | URL                                             |
-| ---------------------------------------------------------------------------------------------------------- | ------------------- | --------------- | ------ | ----------------------------------------------- |
-| n8n Hackathon Warszawa · Mikołajki bez ręcznej roboty, pełne funu!                                         | Warszawa, Poland    | 7 Dec 2026      |        | [Link](https://luma.com/n8n-hackathon-warszawa) |
-| ISPE Emerging Leader Hackathon: Plug-and-Play Orchestration across Laboratory, Manufacturing and Warehouse | Berlin, Germany     | 8 Dec-9, 2026   |        | [Link](https://luma.com/jzu02pjb)               |
-| Forgis x NVIDIA Physical AI Hackathon                                                                      | Zurich, Switzerland | 11 Dec-13, 2026 | AI     | [Link](https://luma.com/oj617tvc)               |
+| Hackathon Name                                     | Location                           | Date            | Topics | URL                                    |
+| -------------------------------------------------- | ---------------------------------- | --------------- | ------ | -------------------------------------- |
+| Light x Lovable x Google Finance Hackathon         | Zürich, Switzerland                | 9 Dec 2026      |        | [Link](https://luma.com/sy04oynm)      |
+| Code of Law: The Legal Tech Hackathon              | London, UK                         | 9 Dec 2026      |        | [Link](https://luma.com/oko4brzp)      |
+| Grok Build Prague Hackathon: Build Something Merry | Hlavní Město Praha, Czech Republic | 9 Dec 2026      |        | [Link](https://luma.com/spacexsi-il7n) |
+| Forgis x NVIDIA Physical AI Hackathon              | Zurich, Switzerland                | 11 Dec-13, 2026 | AI     | [Link](https://luma.com/oj617tvc)      |
 
 <!-- UPCOMING_TABLE_END -->
 
@@ -34,28 +35,28 @@ _Showing last 20 events_
 
 <!-- PAST_TABLE_START -->
 
-| Hackathon Name                                                                              | Location                         | Date          | Topics | URL                                                |
-| ------------------------------------------------------------------------------------------- | -------------------------------- | ------------- | ------ | -------------------------------------------------- |
-| ALFRD Hackathon: Building the financial infrastructure of tomorrow                          | London, UK                       | 5 Dec 2026    |        | [Link](https://luma.com/jl7wx52x)                  |
-| Ahead of Time: A Hackathon by Mistral and ClickHouse                                        | Paris, France                    | 5 Dec 2026    |        | [Link](https://luma.com/clickh-mistral-hack-paris) |
-| AI Sales Hackathon Stockholm                                                                | Stockholm, Sweden                | 5 Dec 2026    |        | [Link](https://luma.com/glbtr3yz)                  |
-| Accelerate ME Hackathon                                                                     | Manchester, UK                   | 5 Dec 2026    |        | [Link](https://luma.com/amehackathon)              |
-| Wellness Hackathon: Build AI That Makes People Feel Better                                  | London, UK                       | 5 Dec 2026    |        | [Link](https://luma.com/encode-4ntf)               |
-| AI HACKATHON - START Stuttgart                                                              | Leinfelden-echterdingen, Germany | 5 Dec 2026    |        | [Link](https://luma.com/967wq8tp)                  |
-| XDESIGN HACKATHON powered by Lovable, Figma, Superchat, Langdock, Elevenlabs, Rebrand & LAP | Berlin, Germany                  | 5 Dec 2026    |        | [Link](https://luma.com/0fef433p)                  |
-| Sustainability Hackathon - Give(a)Go x The Mill                                             | Drogheda, Ireland                | 5 Dec 2026    |        | [Link](https://luma.com/sustainability-drogheda)   |
-| Long Tail Hackathon - Talent Hub Fridays - Web3 Co-Working @ Dogpatch Labs                  | Dublin 1, Ireland                | 4 Dec 2026    |        | [Link](https://luma.com/7ydhmzgj)                  |
-| Automate Something: Skopje Hackathon                                                        | Shkupi, North Macedonia          | 4 Dec-6, 2026 |        | [Link](https://luma.com/scyixkky)                  |
-| AI Builders Hackathon                                                                       | Budapest, Hungary                | 4 Dec-6, 2026 |        | [Link](https://luma.com/startup-kmig)              |
-| Adornment Physics: Hackathon in a Church                                                    | London, UK                       | 3 Dec-4, 2026 |        | [Link](https://luma.com/12zicsyw)                  |
-| Samba TV Hackathon - Warsaw                                                                 | Warszawa, Poland                 | 3 Dec 2026    |        | [Link](https://luma.com/yqy2119p)                  |
-| Buildathon Lab Evening #1 + Battleboat Movie Night                                          | Tallinn, Estonia                 | 2 Dec 2026    |        | [Link](https://luma.com/jhezbc1y)                  |
-| Finance Engineer Hackathon                                                                  | Paris, France                    | 2 Dec 2026    |        | [Link](https://luma.com/umg16123)                  |
-| Manus Fellow Event - Build It with Manus: The Dublin AI Hackathon                           | Dublin, Ireland                  | 1 Dec 2026    |        | [Link](https://luma.com/pai-manus01)               |
-| merry vibe-mas: festive hackathon w/ tiiny.host + plugged                                   | London, UK                       | 1 Dec 2026    |        | [Link](https://luma.com/merryvibemas26)            |
-| A51 AI x Bio Hackathon                                                                      | Paris, France                    | 1 Dec-2, 2026 |        | [Link](https://luma.com/pc12oeyn)                  |
-| Consumer AI Hackathon: Ship an App People Love in a Day                                     | London, UK                       | 29 Nov 2026   |        | [Link](https://luma.com/encode-husb)               |
-| Codex Community: #Hackathon Day 2                                                           | Şişli, Turkey                    | 29 Nov 2026   |        | [Link](https://luma.com/22e60hh3)                  |
+| Hackathon Name                                                                                             | Location                         | Date          | Topics | URL                                                |
+| ---------------------------------------------------------------------------------------------------------- | -------------------------------- | ------------- | ------ | -------------------------------------------------- |
+| ISPE Emerging Leader Hackathon: Plug-and-Play Orchestration across Laboratory, Manufacturing and Warehouse | Berlin, Germany                  | 8 Dec-9, 2026 |        | [Link](https://luma.com/jzu02pjb)                  |
+| n8n Hackathon Warszawa · Mikołajki bez ręcznej roboty, pełne funu!                                         | Warszawa, Poland                 | 7 Dec 2026    |        | [Link](https://luma.com/n8n-hackathon-warszawa)    |
+| XDESIGN HACKATHON powered by Lovable, Figma, Superchat, Langdock, Elevenlabs, Rebrand & LAP                | Berlin, Germany                  | 5 Dec 2026    |        | [Link](https://luma.com/0fef433p)                  |
+| AI HACKATHON - START Stuttgart                                                                             | Leinfelden-echterdingen, Germany | 5 Dec 2026    |        | [Link](https://luma.com/967wq8tp)                  |
+| Wellness Hackathon: Build AI That Makes People Feel Better                                                 | London, UK                       | 5 Dec 2026    |        | [Link](https://luma.com/encode-4ntf)               |
+| Accelerate ME Hackathon                                                                                    | Manchester, UK                   | 5 Dec 2026    |        | [Link](https://luma.com/amehackathon)              |
+| AI Sales Hackathon Stockholm                                                                               | Stockholm, Sweden                | 5 Dec 2026    |        | [Link](https://luma.com/glbtr3yz)                  |
+| ALFRD Hackathon: Building the financial infrastructure of tomorrow                                         | London, UK                       | 5 Dec 2026    |        | [Link](https://luma.com/jl7wx52x)                  |
+| Sustainability Hackathon - Give(a)Go x The Mill                                                            | Drogheda, Ireland                | 5 Dec 2026    |        | [Link](https://luma.com/sustainability-drogheda)   |
+| Ahead of Time: A Hackathon by Mistral and ClickHouse                                                       | Paris, France                    | 5 Dec 2026    |        | [Link](https://luma.com/clickh-mistral-hack-paris) |
+| Long Tail Hackathon - Talent Hub Fridays - Web3 Co-Working @ Dogpatch Labs                                 | Dublin 1, Ireland                | 4 Dec 2026    |        | [Link](https://luma.com/7ydhmzgj)                  |
+| Automate Something: Skopje Hackathon                                                                       | Shkupi, North Macedonia          | 4 Dec-6, 2026 |        | [Link](https://luma.com/scyixkky)                  |
+| AI Builders Hackathon                                                                                      | Budapest, Hungary                | 4 Dec-6, 2026 |        | [Link](https://luma.com/startup-kmig)              |
+| Samba TV Hackathon - Warsaw                                                                                | Warszawa, Poland                 | 3 Dec 2026    |        | [Link](https://luma.com/yqy2119p)                  |
+| Adornment Physics: Hackathon in a Church                                                                   | London, UK                       | 3 Dec-4, 2026 |        | [Link](https://luma.com/12zicsyw)                  |
+| Finance Engineer Hackathon                                                                                 | Paris, France                    | 2 Dec 2026    |        | [Link](https://luma.com/umg16123)                  |
+| Buildathon Lab Evening #1 + Battleboat Movie Night                                                         | Tallinn, Estonia                 | 2 Dec 2026    |        | [Link](https://luma.com/jhezbc1y)                  |
+| A51 AI x Bio Hackathon                                                                                     | Paris, France                    | 1 Dec-2, 2026 |        | [Link](https://luma.com/pc12oeyn)                  |
+| merry vibe-mas: festive hackathon w/ tiiny.host + plugged                                                  | London, UK                       | 1 Dec 2026    |        | [Link](https://luma.com/merryvibemas26)            |
+| Manus Fellow Event - Build It with Manus: The Dublin AI Hackathon                                          | Dublin, Ireland                  | 1 Dec 2026    |        | [Link](https://luma.com/pai-manus01)               |
 
 <!-- PAST_TABLE_END -->
 
