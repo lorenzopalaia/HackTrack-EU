@@ -16,13 +16,14 @@ Whether you're a seasoned hacker or a beginner looking for your first hackathon,
 
 ### 🟢 Upcoming Hackathons
 
-_Last updated: 16 December 2026 at 03:24_
+_Last updated: 16 December 2026 at 18:36_
 
 <!-- UPCOMING_TABLE_START -->
 
-| Hackathon Name              | Location      | Date        | Topics | URL                                      |
-| --------------------------- | ------------- | ----------- | ------ | ---------------------------------------- |
-| Grok Build Hackathon Vienna | Wien, Austria | 18 Dec 2026 |        | [Link](https://luma.com/spacexai-vienna) |
+| Hackathon Name                      | Location        | Date        | Topics | URL                                       |
+| ----------------------------------- | --------------- | ----------- | ------ | ----------------------------------------- |
+| Buildathon Berlin by MongoDB & HYPE | Berlin, Germany | 17 Dec 2026 |        | [Link](https://luma.com/buildathonberlin) |
+| Grok Build Hackathon Vienna         | Wien, Austria   | 18 Dec 2026 |        | [Link](https://luma.com/spacexai-vienna)  |
 
 <!-- UPCOMING_TABLE_END -->
 
@@ -42,8 +43,8 @@ _Showing last 20 events_
 | Ho Ho Hack: AI Safety & Agentic AI Hackathon                                   | Warszawa, Poland                   | 12 Dec 2026     |        | [Link](https://luma.com/mqx5rbqy)         |
 | Paris AI Hackathon                                                             | Paris, France                      | 12 Dec 2026     |        | [Link](https://luma.com/59bj0lgf)         |
 | Winter Hackathon ❄️ (supported by Lovable)                                     | Berlin, Germany                    | 12 Dec 2026     |        | [Link](https://luma.com/2zl1ik82)         |
-| Orchestra Hackathon                                                            | London, UK                         | 12 Dec 2026     |        | [Link](https://luma.com/qga6hf4t)         |
 | TU Berlin Machine Learning Hackathon                                           | Berlin, Germany                    | 12 Dec 2026     |        | [Link](https://luma.com/vjpy6vb2)         |
+| Orchestra Hackathon                                                            | London, UK                         | 12 Dec 2026     |        | [Link](https://luma.com/qga6hf4t)         |
 | Forgis x NVIDIA Physical AI Hackathon                                          | Zurich, Switzerland                | 11 Dec-13, 2026 | AI     | [Link](https://luma.com/oj617tvc)         |
 | Build the Future of Learning - AI Society Vienna x Lovable Hackathon feat. ASG | Wien, Austria                      | 11 Dec 2026     |        | [Link](https://luma.com/qa3gdhhk)         |
 | Volunteer at the AMD Hackathon                                                 | Berlin, Germany                    | 11 Dec 2026     |        | [Link](https://luma.com/85a90ju7)         |
