@@ -16,15 +16,17 @@ Whether you're a seasoned hacker or a beginner looking for your first hackathon,
 
 ### 🟢 Upcoming Hackathons
 
-_Last updated: 23 December 2026 at 19:23_
+_Last updated: 29 December 2026 at 16:09_
 
 <!-- UPCOMING_TABLE_START -->
 
-| Hackathon Name                                                    | Location               | Date       | Topics | URL                               |
-| ----------------------------------------------------------------- | ---------------------- | ---------- | ------ | --------------------------------- |
-| Hackathon CentraleSupélec Metz                                    | Metz, France           | 9 Jan 2027 |        | [Link](https://luma.com/zfgoy4le) |
-| Hackathon CentraleSupélec Rennes                                  | Cesson-sévigné, France | 9 Jan 2027 |        | [Link](https://luma.com/sxso9l11) |
-| [MENTORS/JURY] Hackathon CentraleSupélec Paris-Saclay/Rennes/Metz | Gif-sur-yvette, France | 9 Jan 2027 |        | [Link](https://luma.com/7mevmtvy) |
+| Hackathon Name                                                    | Location               | Date            | Topics | URL                                         |
+| ----------------------------------------------------------------- | ---------------------- | --------------- | ------ | ------------------------------------------- |
+| Replit Business Hackathon 2027                                    | Bakı                   | 2 Jan 2027      |        | [Link](https://luma.com/tx1jlxpg)           |
+| Hackathon CentraleSupélec Metz                                    | Metz, France           | 9 Jan 2027      |        | [Link](https://luma.com/zfgoy4le)           |
+| Hackathon CentraleSupélec Rennes                                  | Cesson-sévigné, France | 9 Jan 2027      |        | [Link](https://luma.com/sxso9l11)           |
+| [MENTORS/JURY] Hackathon CentraleSupélec Paris-Saclay/Rennes/Metz | Gif-sur-yvette, France | 9 Jan 2027      |        | [Link](https://luma.com/7mevmtvy)           |
+| BarcelonaHackathon                                                | Barcelona, Spain       | 12 Feb-14, 2027 |        | [Link](https://www.barcelonahackathon.com/) |
 
 <!-- UPCOMING_TABLE_END -->
 
@@ -36,26 +38,26 @@ _Showing last 20 events_
 
 | Hackathon Name                                                                 | Location            | Date            | Topics | URL                                       |
 | ------------------------------------------------------------------------------ | ------------------- | --------------- | ------ | ----------------------------------------- |
-| Lightning Hackathon: Build for Hospice                                         | Oradea, Romania     | 19 Dec 2026     |        | [Link](https://luma.com/8ekuraha)         |
 | Kaoly Hackathon                                                                | Paris, France       | 19 Dec 2026     |        | [Link](https://luma.com/2iwa7ioo)         |
-| Future of Christmas Hackathon                                                  | Bruxelles, Belgium  | 19 Dec 2026     |        | [Link](https://luma.com/qb00kmal)         |
 | Codex for GTM Engineering Hackathon - Warsaw                                   | Warszawa, Poland    | 19 Dec 2026     |        | [Link](https://luma.com/codex-gtm-warsaw) |
+| Lightning Hackathon: Build for Hospice                                         | Oradea, Romania     | 19 Dec 2026     |        | [Link](https://luma.com/8ekuraha)         |
+| Future of Christmas Hackathon                                                  | Bruxelles, Belgium  | 19 Dec 2026     |        | [Link](https://luma.com/qb00kmal)         |
 | Grok Build Hackathon Vienna                                                    | Wien, Austria       | 18 Dec 2026     |        | [Link](https://luma.com/spacexai-vienna)  |
 | Buildathon Berlin by MongoDB & HYPE                                            | Berlin, Germany     | 17 Dec 2026     |        | [Link](https://luma.com/buildathonberlin) |
 | Sync Night x Factory Berlin - Mini- Hackathon                                  | Berlin, Germany     | 16 Dec 2026     |        | [Link](https://luma.com/j7dkf1qq)         |
 | Buildathon London by MongoDB & HYPE                                            | London, UK          | 15 Dec 2026     |        | [Link](https://luma.com/buildathonlondon) |
-| EESTISTARTUP -Vibe Coding Hackathon                                            | Tallinn, Estonia    | 13 Dec 2026     |        | [Link](https://luma.com/a4d66kfq)         |
 | Battle Day - Aggressive Machines Battleboat Buildathon Finals                  | Tallinn, Estonia    | 13 Dec 2026     |        | [Link](https://luma.com/b7xg51eg)         |
 | Algosoup FDE Hackathon                                                         | London, UK          | 13 Dec 2026     |        | [Link](https://luma.com/3us4w42d)         |
-| TU Berlin Machine Learning Hackathon                                           | Berlin, Germany     | 12 Dec 2026     |        | [Link](https://luma.com/vjpy6vb2)         |
+| EESTISTARTUP -Vibe Coding Hackathon                                            | Tallinn, Estonia    | 13 Dec 2026     |        | [Link](https://luma.com/a4d66kfq)         |
 | Winter Hackathon ❄️ (supported by Lovable)                                     | Berlin, Germany     | 12 Dec 2026     |        | [Link](https://luma.com/2zl1ik82)         |
 | Paris AI Hackathon                                                             | Paris, France       | 12 Dec 2026     |        | [Link](https://luma.com/59bj0lgf)         |
+| TU Berlin Machine Learning Hackathon                                           | Berlin, Germany     | 12 Dec 2026     |        | [Link](https://luma.com/vjpy6vb2)         |
 | Orchestra Hackathon                                                            | London, UK          | 12 Dec 2026     |        | [Link](https://luma.com/qga6hf4t)         |
 | Ho Ho Hack: AI Safety & Agentic AI Hackathon                                   | Warszawa, Poland    | 12 Dec 2026     |        | [Link](https://luma.com/mqx5rbqy)         |
 | Forgis x NVIDIA Physical AI Hackathon                                          | Zurich, Switzerland | 11 Dec-13, 2026 | AI     | [Link](https://luma.com/oj617tvc)         |
 | Build the Future of Learning - AI Society Vienna x Lovable Hackathon feat. ASG | Wien, Austria       | 11 Dec 2026     |        | [Link](https://luma.com/qa3gdhhk)         |
+| MKIK AI Hackathon                                                              | Budapest, Hungary   | 11 Dec 2026     |        | [Link](https://luma.com/qyboekrc)         |
 | Hack the Heck: AI Hacking Hackathon                                            | London, UK          | 11 Dec 2026     |        | [Link](https://luma.com/woinor1c)         |
-| Volunteer at the AMD Hackathon                                                 | Berlin, Germany     | 11 Dec 2026     |        | [Link](https://luma.com/85a90ju7)         |
 
 <!-- PAST_TABLE_END -->
 
